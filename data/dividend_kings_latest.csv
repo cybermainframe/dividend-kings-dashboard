@@ -1,50 +1,48 @@
 date,ticker,name,sector,industry,price,low_52w,high_52w,pct_from_low,pct_from_high,dividend_yield_pct,trailing_pe,market_cap,updated_at
-2026-11-23,NFG,National Fuel Gas Company,Energy,Oil & Gas Integrated,72.96,72.7,95.34,0.36,-23.47,3.03,10.39,6935604736.0,2026-11-23T18:48:25.388521+00:00
-2026-11-23,UVV,Universal Corporation,Consumer Defensive,Tobacco,31.8,31.33,56.41,1.5,-43.62,10.3,,792678848.0,2026-11-23T18:48:44.229238+00:00
-2026-11-23,FUL,H. B. Fuller Company,Basic Materials,Specialty Chemicals,47.64,46.11,67.72,3.32,-29.65,2.12,13.27,2564419328.0,2026-11-23T18:48:14.685109+00:00
-2026-11-23,TR,"Tootsie Roll Industries, Inc.",Consumer Defensive,Confectioners,37.13,33.68,44.84,10.25,-17.2,96.0,33.75,2774657280.0,2026-11-23T18:48:28.595757+00:00
-2026-11-23,DOV,Dover Corporation,Industrials,Specialty Industrial Machinery,202.56,179.82,235.79,12.65,-14.09,1.08,23.64,26942035968.0,2026-11-23T18:48:33.111479+00:00
-2026-11-23,PH,Parker-Hannifin Corporation,Industrials,Specialty Industrial Machinery,915.92,811.67,1095.44,12.84,-16.39,92.0,31.46,115495198720.0,2026-11-23T18:48:13.463370+00:00
-2026-11-23,PEP,"Pepsico, Inc.",Consumer Defensive,Beverages - Non-Alcoholic,140.16,123.47,166.41,13.52,-15.78,4.21,17.63,191001804800.0,2026-11-23T18:48:31.190448+00:00
-2026-11-23,CBSH,"Commerce Bancshares, Inc.",Financial Services,Banks - Regional,53.42,46.52,60.63,14.81,-11.9,2.08,12.87,7561249792.0,2026-11-23T18:48:36.810059+00:00
-2026-11-23,RPM,RPM International Inc.,Basic Materials,Specialty Chemicals,105.05,91.43,119.83,14.89,-12.33,2.22,19.42,13397413888.0,2026-11-23T18:48:24.158587+00:00
-2026-11-23,MSA,MSA Safety Incorporated,Industrials,Security & Protection Services,174.7,151.27,206.5,15.49,-15.4,1.27,22.43,6729526784.0,2026-11-23T18:48:29.175501+00:00
-2026-11-23,NWN,Northwest Natural Holding Compa,Utilities,Utilities - Regulated Gas,50.83,43.91,54.81,15.77,-7.26,3.91,16.78,2144347008.0,2026-11-23T18:48:16.532364+00:00
-2026-11-23,ITW,Illinois Tool Works Inc.,Industrials,Specialty Industrial Machinery,280.71,236.31,299.98,18.79,-6.42,2.51,25.04,79777775616.0,2026-11-23T18:48:32.467526+00:00
-2026-11-23,MSEX,Middlesex Water Company,Utilities,Utilities - Regulated Water,56.76,47.73,60.32,18.91,-5.91,2.56,20.49,1085704960.0,2026-11-23T18:48:24.772146+00:00
-2026-11-23,KMB,Kimberly-Clark Corporation,Consumer Defensive,Household & Personal Products,107.4,90.09,115.43,19.22,-6.96,4.81,20.5,65911799808.0,2026-11-23T18:48:39.827934+00:00
-2026-11-23,SYY,Sysco Corporation,Consumer Defensive,Food Distribution,79.79,66.76,89.92,19.52,-11.27,2.81,21.22,39278333952.0,2026-11-23T18:48:20.437679+00:00
-2026-11-23,FRT,Federal Realty Investment Trust,Real Estate,REIT - Retail,110.0,91.52,126.84,20.19,-13.28,4.21,22.0,9519844352.0,2026-11-23T18:48:43.022348+00:00
-2026-11-23,ADM,Archer-Daniels-Midland Company,Consumer Defensive,Farm Products,67.26,55.6,88.09,20.98,-23.64,3.11,13.14,32010326016.0,2026-11-23T18:48:25.972346+00:00
-2026-11-23,CWT,California Water Service Group,Utilities,Utilities - Regulated Water,48.9,40.13,53.11,21.86,-7.93,2.73,21.64,3074683136.0,2026-11-23T18:48:31.822023+00:00
-2026-11-23,FTS,Fortis Inc.,Utilities,Utilities - Regulated Electric,58.97,48.39,61.23,21.88,-3.69,3.14,23.22,30419304448.0,2026-11-23T18:48:35.002885+00:00
-2026-11-23,HRL,Hormel Foods Corporation,Consumer Defensive,Packaged Foods,23.08,18.77,26.03,22.93,-11.35,4.97,37.22,12699344896.0,2026-11-23T18:48:41.695569+00:00
-2026-11-23,CINF,Cincinnati Financial Corporatio,Financial Services,Insurance - Property & Casualty,186.83,151.7,195.72,23.16,-4.54,2.02,10.96,28680333312.0,2026-11-23T18:48:41.090724+00:00
-2026-11-23,SPGI,S&P Global Inc.,Financial Services,Financial Data & Stock Exchanges,450.45,358.55,518.88,25.63,-13.19,88.0,26.91,130584010752.0,2026-11-23T18:48:35.606672+00:00
-2026-11-23,WMT,Walmart Inc.,Consumer Defensive,Discount Stores,129.14,102.15,134.84,26.42,-4.23,77.0,46.79,1027706322944.0,2026-11-23T18:48:22.305826+00:00
-2026-11-23,PG,Procter & Gamble Company (The),Consumer Defensive,Household & Personal Products,169.99,133.74,173.59,27.1,-2.08,2.57,25.6,393988341760.0,2026-11-23T18:48:38.644058+00:00
-2026-11-23,ABT,Abbott Laboratories,Healthcare,Medical Devices,102.95,80.89,126.7,27.27,-18.75,2.45,38.41,178303385600.0,2026-11-23T18:48:15.296345+00:00
-2026-11-23,AWR,American States Water Company,Utilities,Utilities - Regulated Water,86.46,67.72,91.36,27.68,-5.36,2.42,23.69,3427484672.0,2026-11-23T18:48:18.493169+00:00
-2026-11-23,TNC,Tennant Company,Industrials,Specialty Industrial Machinery,76.14,59.62,91.52,27.71,-16.81,1.76,55.99,1295128960.0,2026-11-23T18:48:44.875548+00:00
-2026-11-23,PPG,"PPG Industries, Inc.",Basic Materials,Specialty Chemicals,120.51,94.29,130.22,27.81,-7.46,2.53,16.93,26620659712.0,2026-11-23T18:48:36.198353+00:00
-2026-11-23,LOW,"Lowe's Companies, Inc.",Consumer Cyclical,Home Improvement Retail,227.01,177.33,288.04,28.02,-21.19,2.26,19.04,127362072576.0,2026-11-23T18:48:22.928038+00:00
-2026-11-23,ED,"Consolidated Edison, Inc.",Utilities,Utilities - Regulated Electric,118.02,91.99,122.0,28.3,-3.26,2.97,18.94,43807133696.0,2026-11-23T18:48:34.414826+00:00
-2026-11-23,UBSI,"United Bankshares, Inc.",Financial Services,Banks - Regional,46.57,35.62,50.47,30.75,-7.73,3.3,12.65,6264023552.0,2026-11-23T18:48:37.440484+00:00
-2026-11-23,EMR,Emerson Electric Company,Industrials,Specialty Industrial Machinery,158.89,121.3,171.39,30.99,-7.29,1.58,33.17,87165681664.0,2026-11-23T18:48:15.891700+00:00
-2026-11-23,CDUAF,Canadian Utilities Limited,Utilities,Utilities - Diversified,38.11,28.79,40.6,32.38,-6.13,3.33,381.1,10380481536.0,2026-11-23T18:48:43.630572+00:00
-2026-11-23,CL,Colgate-Palmolive Company,Consumer Defensive,Household & Personal Products,98.31,74.18,101.81,32.52,-3.44,2.15,38.25,78144659456.0,2026-11-23T18:48:29.831942+00:00
-2026-11-23,GPC,Genuine Parts Company,Consumer Cyclical,Auto Parts,119.82,89.11,147.43,34.46,-18.73,3.59,460.83,16518272000.0,2026-11-23T18:48:19.166297+00:00
-2026-11-23,JNJ,Johnson & Johnson,Healthcare,Drug Manufacturers - General,270.56,196.75,290.25,37.52,-6.78,1.98,41.06,651321868288.0,2026-11-23T18:48:19.824358+00:00
-2026-11-23,FMCB,Farmers & Merchants Bancorp,Financial Services,Banks - Regional,1441.0,1022.42,1533.97,40.94,-6.06,1.62,10.13,1004936128.0,2026-11-23T18:48:30.394179+00:00
-2026-11-23,NDSN,Nordson Corporation,Industrials,Specialty Industrial Machinery,322.14,228.47,338.18,41.0,-4.74,1.22,32.6,17942716416.0,2026-11-23T18:48:26.603171+00:00
-2026-11-23,MO,"Altria Group, Inc.",Consumer Defensive,Tobacco,73.82,52.17,79.97,41.49,-7.69,5.93,15.22,122794909696.0,2026-11-23T18:48:42.322685+00:00
-2026-11-23,KO,Coca-Cola Company (The),Consumer Defensive,Beverages - Non-Alcoholic,95.88,65.99,100.56,45.29,-4.66,2.19,28.28,412444884992.0,2026-11-23T18:48:27.870197+00:00
-2026-11-23,ABM,ABM Industries Incorporated,Industrials,Specialty Business Services,54.43,36.22,55.7,50.26,-2.28,2.16,19.72,3190392320.0,2026-11-23T18:48:38.017565+00:00
-2026-11-23,GWW,"W.W. Grainger, Inc.",Industrials,Industrial Distribution,1389.51,922.67,1518.78,50.6,-8.51,73.0,30.53,65048727552.0,2026-11-23T18:48:27.204077+00:00
-2026-11-23,ABBV,AbbVie Inc.,Healthcare,Drug Manufacturers - General,288.08,188.25,302.93,53.03,-4.9,2.42,49.5,509209968640.0,2026-11-23T18:48:17.792778+00:00
-2026-11-23,GRC,Gorman-Rupp Company (The),Industrials,Specialty Industrial Machinery,67.97,44.03,92.3,54.37,-26.35,1.2,24.28,1795130752.0,2026-11-23T18:48:40.444351+00:00
-2026-11-23,BDX,"Becton, Dickinson and Company",Healthcare,Medical Instruments & Supplies,215.12,139.29,220.36,54.44,-2.38,1.99,42.51,58595852288.0,2026-11-23T18:48:14.064868+00:00
-2026-11-23,SCL,Stepan Company,Basic Materials,Specialty Chemicals,64.79,41.71,72.67,55.31,-10.85,2.55,340.97,1472865024.0,2026-11-23T18:48:21.062710+00:00
-2026-11-23,NUE,Nucor Corporation,Basic Materials,Steel,247.66,149.11,287.7,66.09,-13.92,93.0,15.77,55710797824.0,2026-11-23T18:48:33.731627+00:00
-2026-11-23,SWK,"Stanley Black & Decker, Inc.",Industrials,Tools & Accessories,110.32,62.81,122.68,75.65,-10.07,3.15,19.77,16404167680.0,2026-11-23T18:48:21.661470+00:00
-2026-11-23,TGT,Target Corporation,Consumer Defensive,Discount Stores,169.17,81.68,171.91,107.11,-1.59,2.8,15.72,76589113344.0,2026-11-23T18:48:17.145956+00:00
+2026-11-30,CBSH,"Commerce Bancshares, Inc.",Financial Services,Banks - Regional,53.67,53.45,54.4,0.41,-1.35,2.03,12.93,7597346304.0,2026-11-30T19:46:59.228283+00:00
+2026-11-30,NFG,National Fuel Gas Company,Energy,Oil & Gas Integrated,74.85,72.58,95.34,3.12,-21.49,2.94,10.66,7115523072.0,2026-11-30T19:46:47.238260+00:00
+2026-11-30,UVV,Universal Corporation,Consumer Defensive,Tobacco,33.17,31.33,56.41,5.87,-41.2,10.0,,826828800.0,2026-11-30T19:47:06.918513+00:00
+2026-11-30,TR,"Tootsie Roll Industries, Inc.",Consumer Defensive,Confectioners,35.86,33.68,44.84,6.48,-20.03,1.0,33.2,2679752448.0,2026-11-30T19:46:50.883139+00:00
+2026-11-30,FUL,H. B. Fuller Company,Basic Materials,Specialty Chemicals,50.35,46.11,67.72,9.2,-25.65,1.95,14.03,2710296064.0,2026-11-30T19:46:36.416798+00:00
+2026-11-30,DOV,Dover Corporation,Industrials,Specialty Industrial Machinery,206.07,181.84,235.79,13.32,-12.61,1.01,24.05,27408896000.0,2026-11-30T19:46:55.273129+00:00
+2026-11-30,PH,Parker-Hannifin Corporation,Industrials,Specialty Industrial Machinery,932.39,811.67,1095.44,14.87,-14.88,88.0,31.52,117571387392.0,2026-11-30T19:46:35.146173+00:00
+2026-11-30,PEP,"Pepsico, Inc.",Consumer Defensive,Beverages - Non-Alcoholic,142.07,123.47,166.41,15.07,-14.63,4.09,17.78,193609940992.0,2026-11-30T19:46:53.467842+00:00
+2026-11-30,MSA,MSA Safety Incorporated,Industrials,Security & Protection Services,179.55,154.86,206.5,15.95,-13.05,1.21,23.05,6916741120.0,2026-11-30T19:46:51.498934+00:00
+2026-11-30,NWN,Northwest Natural Holding Compa,Utilities,Utilities - Regulated Gas,51.24,43.91,54.81,16.7,-6.51,3.86,16.91,2161643520.0,2026-11-30T19:46:38.464388+00:00
+2026-11-30,RPM,RPM International Inc.,Basic Materials,Specialty Chemicals,107.11,91.43,119.83,17.15,-10.61,2.12,19.76,13660133376.0,2026-11-30T19:46:45.948862+00:00
+2026-11-30,HRL,Hormel Foods Corporation,Consumer Defensive,Packaged Foods,22.11,18.77,26.03,17.79,-15.06,5.19,35.66,12168256512.0,2026-11-30T19:47:04.287699+00:00
+2026-11-30,ITW,Illinois Tool Works Inc.,Industrials,Specialty Industrial Machinery,283.67,239.04,299.98,18.67,-5.44,2.42,25.4,80619020288.0,2026-11-30T19:46:54.660673+00:00
+2026-11-30,KMB,Kimberly-Clark Corporation,Consumer Defensive,Household & Personal Products,107.06,90.09,115.43,18.84,-7.26,4.69,20.51,65700077568.0,2026-11-30T19:47:02.396488+00:00
+2026-11-30,FTS,Fortis Inc.,Utilities,Utilities - Regulated Electric,58.28,48.39,61.23,20.44,-4.82,3.17,23.13,30060822528.0,2026-11-30T19:46:57.355303+00:00
+2026-11-30,MSEX,Middlesex Water Company,Utilities,Utilities - Regulated Water,58.35,48.32,60.32,20.76,-3.25,2.5,21.07,1116312448.0,2026-11-30T19:46:46.552491+00:00
+2026-11-30,ADM,Archer-Daniels-Midland Company,Consumer Defensive,Farm Products,67.26,55.6,88.09,20.99,-23.64,3.07,12.91,32012703744.0,2026-11-30T19:46:47.943590+00:00
+2026-11-30,SYY,Sysco Corporation,Consumer Defensive,Food Distribution,82.17,66.76,89.92,23.09,-8.62,2.64,21.85,40449888256.0,2026-11-30T19:46:42.274061+00:00
+2026-11-30,FRT,Federal Realty Investment Trust,Real Estate,REIT - Retail,113.74,91.52,126.84,24.28,-10.33,4.05,22.7,9843965952.0,2026-11-30T19:47:05.553605+00:00
+2026-11-30,CWT,Watermark Utilities,Utilities,Utilities - Regulated Water,50.3,40.13,53.11,25.35,-5.29,2.65,22.26,3162710784.0,2026-11-30T19:46:54.066492+00:00
+2026-11-30,CINF,Cincinnati Financial Corporatio,Financial Services,Insurance - Property & Casualty,190.46,151.7,195.72,25.55,-2.69,1.95,11.13,29237575680.0,2026-11-30T19:47:03.696654+00:00
+2026-11-30,WMT,Walmart Inc.,Consumer Defensive,Discount Stores,129.6,102.15,134.84,26.87,-3.88,74.0,46.96,1031371816960.0,2026-11-30T19:46:44.129569+00:00
+2026-11-30,SPGI,S&P Global Inc.,Financial Services,Financial Data & Stock Exchanges,459.58,357.79,517.78,28.45,-11.24,84.0,27.45,133232238592.0,2026-11-30T19:46:57.994958+00:00
+2026-11-30,ED,"Consolidated Edison, Inc.",Utilities,Utilities - Regulated Electric,118.48,91.99,122.0,28.8,-2.89,2.95,19.05,43977879552.0,2026-11-30T19:46:56.742964+00:00
+2026-11-30,UBSI,"United Bankshares, Inc.",Financial Services,Banks - Regional,46.32,35.85,50.47,29.21,-8.22,3.25,12.62,6230396416.0,2026-11-30T19:46:59.822262+00:00
+2026-11-30,PG,Procter & Gamble Company (The),Consumer Defensive,Household & Personal Products,172.96,133.74,174.56,29.32,-0.92,2.52,26.09,400872177664.0,2026-11-30T19:47:01.070402+00:00
+2026-11-30,TNC,Tennant Company,Industrials,Specialty Industrial Machinery,77.51,59.62,91.52,30.01,-15.31,1.65,56.99,1318432384.0,2026-11-30T19:47:07.548600+00:00
+2026-11-30,ABT,Abbott Laboratories,Healthcare,Medical Devices,106.14,80.89,126.7,31.21,-16.23,2.33,39.6,183819632640.0,2026-11-30T19:46:37.233635+00:00
+2026-11-30,AWR,American States Water Company,Utilities,Utilities - Regulated Water,88.95,67.72,91.36,31.35,-2.64,2.36,24.3,3526010368.0,2026-11-30T19:46:40.345853+00:00
+2026-11-30,PPG,"PPG Industries, Inc.",Basic Materials,Specialty Chemicals,124.52,94.29,130.22,32.06,-4.38,2.37,17.49,27506466816.0,2026-11-30T19:46:58.614488+00:00
+2026-11-30,CL,Colgate-Palmolive Company,Consumer Defensive,Household & Personal Products,98.49,74.18,101.81,32.77,-3.26,2.13,38.32,78291722240.0,2026-11-30T19:46:52.128271+00:00
+2026-11-30,LOW,"Lowe's Companies, Inc.",Consumer Cyclical,Home Improvement Retail,237.67,177.33,288.04,34.03,-17.49,2.11,19.87,133344264192.0,2026-11-30T19:46:44.746479+00:00
+2026-11-30,EMR,Emerson Electric Company,Industrials,Specialty Industrial Machinery,162.86,121.3,171.39,34.26,-4.98,1.47,34.0,89344999424.0,2026-11-30T19:46:37.829947+00:00
+2026-11-30,GPC,Genuine Parts Company,Consumer Cyclical,Auto Parts,123.51,89.11,147.43,38.61,-16.22,3.43,475.04,17027667968.0,2026-11-30T19:46:40.987581+00:00
+2026-11-30,JNJ,Johnson & Johnson,Healthcare,Drug Manufacturers - General,273.04,195.77,288.81,39.47,-5.46,1.95,41.18,657280008192.0,2026-11-30T19:46:41.634403+00:00
+2026-11-30,NDSN,Nordson Corporation,Industrials,Specialty Industrial Machinery,325.16,228.54,338.18,42.27,-3.85,1.16,32.58,18111207424.0,2026-11-30T19:46:48.854236+00:00
+2026-11-30,KO,Coca-Cola Company (The),Consumer Defensive,Beverages - Non-Alcoholic,96.35,65.99,100.56,46.0,-4.19,2.18,28.42,414466801664.0,2026-11-30T19:46:50.201612+00:00
+2026-11-30,MO,"Altria Group, Inc.",Consumer Defensive,Tobacco,76.46,52.17,79.97,46.56,-4.38,5.77,15.64,127194701824.0,2026-11-30T19:47:04.973252+00:00
+2026-11-30,ABM,ABM Industries Incorporated,Industrials,Specialty Business Services,54.42,36.22,55.7,50.23,-2.3,2.1,19.65,3189806080.0,2026-11-30T19:47:00.455674+00:00
+2026-11-30,GWW,"W.W. Grainger, Inc.",Industrials,Industrial Distribution,1424.15,934.2,1518.78,52.45,-6.23,70.0,31.29,66670137344.0,2026-11-30T19:46:49.484656+00:00
+2026-11-30,SCL,Stepan Company,Basic Materials,Specialty Chemicals,66.75,43.47,72.67,53.55,-8.15,2.42,351.32,1517538560.0,2026-11-30T19:46:42.880234+00:00
+2026-11-30,ABBV,AbbVie Inc.,Healthcare,Drug Manufacturers - General,290.64,188.25,302.98,54.4,-4.07,2.37,49.94,513748795392.0,2026-11-30T19:46:39.742495+00:00
+2026-11-30,BDX,"Becton, Dickinson and Company",Healthcare,Medical Instruments & Supplies,216.17,139.29,222.78,55.2,-2.97,1.93,43.06,58604302336.0,2026-11-30T19:46:35.809470+00:00
+2026-11-30,GRC,Gorman-Rupp Company (The),Industrials,Specialty Industrial Machinery,70.0,44.62,92.3,56.9,-24.16,1.11,24.73,1848717056.0,2026-11-30T19:47:03.009913+00:00
+2026-11-30,NUE,Nucor Corporation,Basic Materials,Steel,257.81,153.21,287.7,68.28,-10.39,87.0,16.43,57992855552.0,2026-11-30T19:46:56.051782+00:00
+2026-11-30,SWK,"Stanley Black & Decker, Inc.",Industrials,Tools & Accessories,110.22,64.5,122.68,70.88,-10.16,3.03,19.44,16389298176.0,2026-11-30T19:46:43.464346+00:00
+2026-11-30,TGT,Target Corporation,Consumer Defensive,Discount Stores,171.46,86.36,176.73,98.55,-2.98,2.7,15.94,77629431808.0,2026-11-30T19:46:39.097638+00:00
